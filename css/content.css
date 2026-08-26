@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+section {
+    min-height: 100vh;
+    padding: 120px 10%;
+}
+
+
+/* HISTÓRIA */
+
+.historia {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.historia span,
+.time7 span,
+.evolucao span {
+    color: orange;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.historia h1 {
+    font-size: 60px;
+    margin: 20px 0 30px;
+}
+
+.historia p {
+    max-width: 750px;
+
+    font-size: 19px;
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+
+/* TIME 7 */
+
+.time7 {
+    text-align: center;
+}
+
+.time7 h2,
+.evolucao h2 {
+    font-size: 45px;
+    margin: 20px 0 50px;
+}
+
+.cards {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 220px;
+
+    padding: 30px;
+
+    background-color: #1d1d1d;
+
+    border-radius: 12px;
+
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+}
+
+.card h3 {
+    color: orange;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+
+/* EVOLUÇÃO */
+
+.evolucao {
+    text-align: center;
+}
+
+.timeline {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-top: 70px;
+}
+
+.etapa {
+    width: 250px;
+
+    padding: 30px;
+
+    border-left: 3px solid orange;
+
+    text-align: left;
+}
+
+.etapa h3 {
+    font-size: 25px;
+
+    margin-bottom: 15px;
+}
+
+.etapa p {
+    line-height: 1.6;
+}
+
+
+/* FINAL */
+
+.final {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.final h2 {
+    font-size: 70px;
+
+    color: orange;
+
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+.final p {
+    max-width: 600px;
+
+    margin-top: 20px;
+
+    font-size: 20px;
+
+    line-height: 1.6;
+}
+
+
+/* ANIMAÇÃO */
+
+@keyframes flutuar {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
