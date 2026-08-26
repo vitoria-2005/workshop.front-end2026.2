@@ -1,4 +1,49 @@
-# 🍥 Naruto — O Caminho de um Ninja
+---
+
+## 🌿 Organização com Git
+
+O projeto foi desenvolvido utilizando branches para permitir que cada integrante trabalhasse em uma seção diferente do site.
+
+### Branches utilizadas
+
+- `feature/content` — desenvolvimento do Conteúdo Principal / Main;
+- `feature/header` — desenvolvimento do Header / Hero.
+
+Cada integrante desenvolveu sua parte separadamente e, posteriormente, as alterações serão integradas ao projeto principal.
+
+### Git Semântico
+
+Os commits seguem o padrão de Git Semântico solicitado na atividade:
+
+- `feat` — adição de uma nova funcionalidade;
+- `fix` — ajuste de um determinado item ou funcionalidade;
+- `docs` — ajuste ou aplicação na documentação;
+- `chore` — tarefa de manutenção, ferramentas ou dependências.
+
+---
+
+## 👥 Integrantes
+
+- **Kauã Oliveira** — Conteúdo Principal / Main
+- **Vitória** — Header / Hero
+
+---
+
+## 📚 Atividade
+
+**Workshop Front-End 2026.2**
+
+A atividade tem como objetivo desenvolver uma página web utilizando **HTML5 + CSS3**, aplicando conceitos de desenvolvimento colaborativo com **Git e GitHub**.
+
+O projeto foi dividido entre os integrantes, com cada pessoa responsável por uma seção diferente do site.
+
+---
+
+## 🍥 Tema
+
+**Naruto — O Caminho de um Ninja**
+
+Uma página inspirada na jornada de Naruto Uzumaki, destacando sua evolução, seus companheiros e sua determinação para alcançar o sonho de se tornar Hokage.
 
 Projeto desenvolvido para a atividade de **Workshop Front-End 2026.2**.
 
