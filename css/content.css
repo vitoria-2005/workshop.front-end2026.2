@@ -1,8 +1,17 @@
+/* =========================
+   RESET
+========================= */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
+
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
 
 html {
     scroll-behavior: smooth;
@@ -20,7 +29,9 @@ section {
 }
 
 
-/* HISTÓRIA */
+/* =========================
+   HISTÓRIA
+========================= */
 
 .historia {
     display: flex;
@@ -32,16 +43,20 @@ section {
     text-align: center;
 }
 
-.historia span,
-.time7 span,
-.evolucao span {
+.historia > span,
+.time7 > span,
+.evolucao > span,
+.final-texto > span {
     color: orange;
+
     font-weight: bold;
+
     letter-spacing: 3px;
 }
 
 .historia h1 {
     font-size: 60px;
+
     margin: 20px 0 30px;
 }
 
@@ -49,13 +64,16 @@ section {
     max-width: 750px;
 
     font-size: 19px;
+
     line-height: 1.8;
 
     margin-bottom: 20px;
 }
 
 
-/* TIME 7 */
+/* =========================
+   TIME 7
+========================= */
 
 .time7 {
     text-align: center;
@@ -64,8 +82,14 @@ section {
 .time7 h2,
 .evolucao h2 {
     font-size: 45px;
+
     margin: 20px 0 50px;
 }
+
+
+/* =========================
+   CARDS
+========================= */
 
 .cards {
     display: flex;
@@ -77,36 +101,76 @@ section {
     flex-wrap: wrap;
 }
 
+
 .card {
     width: 220px;
-
-    padding: 30px;
 
     background-color: #1d1d1d;
 
     border-radius: 12px;
 
+    overflow: hidden;
+
+    border: 1px solid #333;
+
     transition: 0.4s;
 }
 
-.card:hover {
-    transform: translateY(-15px);
+
+/* IMAGEM DOS PERSONAGENS */
+
+.card img {
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: 0.4s;
 }
+
+
+/* NOME */
 
 .card h3 {
     color: orange;
 
     font-size: 25px;
 
-    margin-bottom: 20px;
+    margin: 20px 0 10px;
 }
+
+
+/* DESCRIÇÃO */
 
 .card p {
     line-height: 1.6;
+
+    padding: 0 20px 25px;
 }
 
 
-/* EVOLUÇÃO */
+/* EFEITO DO CARD */
+
+.card:hover {
+    transform: translateY(-15px);
+
+    border-color: orange;
+}
+
+
+/* ZOOM NA IMAGEM */
+
+.card:hover img {
+    transform: scale(1.08);
+}
+
+
+/* =========================
+   EVOLUÇÃO
+========================= */
 
 .evolucao {
     text-align: center;
@@ -122,38 +186,136 @@ section {
     margin-top: 70px;
 }
 
+
+/* CARD DA EVOLUÇÃO */
+
 .etapa {
-    width: 250px;
+    width: 280px;
 
-    padding: 30px;
+    background-color: #1d1d1d;
 
-    border-left: 3px solid orange;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    border: 1px solid #333;
 
     text-align: left;
+
+    transition: 0.4s;
 }
+
+
+/* IMAGEM GENIN / SHIPPUDEN / HOKAGE */
+
+.etapa img {
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: 0.4s;
+}
+
+
+/* CONTEÚDO DA ETAPA */
+
+.etapa-conteudo {
+    padding: 25px;
+}
+
+
+/* NÚMERO */
+
+.numero {
+    color: orange;
+
+    font-size: 30px;
+
+    font-weight: bold;
+}
+
+
+/* TÍTULO DA ETAPA */
 
 .etapa h3 {
     font-size: 25px;
 
-    margin-bottom: 15px;
+    margin: 15px 0;
 }
+
+
+/* TEXTO */
 
 .etapa p {
     line-height: 1.6;
 }
 
 
-/* FINAL */
+/* EFEITO DO CARD */
+
+.etapa:hover {
+    transform: translateY(-10px);
+
+    border-color: orange;
+}
+
+
+/* ZOOM DA IMAGEM */
+
+.etapa:hover img {
+    transform: scale(1.08);
+}
+
+
+/* =========================
+   FINAL
+========================= */
 
 .final {
     display: flex;
 
-    flex-direction: column;
-
     justify-content: center;
+
     align-items: center;
 
-    text-align: center;
+    gap: 60px;
+}
+
+
+/* IMAGEM DO NUNCA DESISTA */
+
+.final-imagem {
+    width: 400px;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+}
+
+.final-imagem img {
+    width: 100%;
+
+    display: block;
+
+    transition: 0.5s;
+}
+
+
+/* EFEITO DA IMAGEM FINAL */
+
+.final-imagem:hover img {
+    transform: scale(1.05);
+}
+
+
+/* TEXTO FINAL */
+
+.final-texto {
+    max-width: 500px;
 }
 
 .final h2 {
@@ -161,21 +323,19 @@ section {
 
     color: orange;
 
-    animation: flutuar 3s ease-in-out infinite;
+    margin: 20px 0;
 }
 
 .final p {
-    max-width: 600px;
-
-    margin-top: 20px;
-
     font-size: 20px;
 
     line-height: 1.6;
 }
 
 
-/* ANIMAÇÃO */
+/* =========================
+   ANIMAÇÃO
+========================= */
 
 @keyframes flutuar {
 
@@ -189,6 +349,97 @@ section {
 
     100% {
         transform: translateY(0);
+    }
+
+}
+
+.final h2 {
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 768px) {
+
+    /* SEÇÕES */
+
+    section {
+        padding: 100px 5%;
+    }
+
+
+    /* HISTÓRIA */
+
+    .historia h1 {
+        font-size: 40px;
+    }
+
+    .historia p {
+        font-size: 16px;
+    }
+
+
+    /* TÍTULOS */
+
+    .time7 h2,
+    .evolucao h2 {
+        font-size: 35px;
+    }
+
+
+    /* CARDS */
+
+    .cards {
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+
+        max-width: 350px;
+    }
+
+
+    /* EVOLUÇÃO */
+
+    .timeline {
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .etapa {
+        width: 90%;
+
+        max-width: 350px;
+    }
+
+
+    /* FINAL */
+
+    .final {
+        flex-direction: column;
+
+        gap: 40px;
+    }
+
+    .final-imagem {
+        width: 90%;
+
+        max-width: 400px;
+    }
+
+    .final-texto {
+        text-align: center;
+    }
+
+    .final h2 {
+        font-size: 45px;
     }
 
 }
